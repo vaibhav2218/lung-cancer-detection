@@ -1,0 +1,112 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---------- PAGE ----------
+\usepackage[left=0.7in,right=0.7in,top=0.6in,bottom=0.7in]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+
+\pagenumbering{gobble}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% ---------- SECTION FORMAT ----------
+\titleformat{\section}
+  {\bfseries\large}
+  {}
+  {0pt}
+  {}
+\titlespacing*{\section}{0pt}{10pt}{6pt}
+
+\newcommand{\sectionrule}{\vspace{-4pt}\hrule\vspace{6pt}}
+
+% ---------- LIST ----------
+\setlist[itemize]{
+  leftmargin=1.4em,
+  itemsep=2pt,
+  topsep=3pt
+}
+
+\begin{document}
+
+% ================= HEADER =================
+{\Large \textbf{Vaibhav Singh}}\\
++91-9936746586 \quad
+\href{mailto:2k22.csiot.2212424@gmail.com}{2k22.csiot.2212424@gmail.com}\\
+\href{https://linkedin.com/in/vaibhav-singh-a08a792b0}{linkedin.com/in/vaibhav-singh-a08a792b0}
+
+% ================= CAREER OBJECTIVE =================
+\section*{Career Objective}
+\sectionrule
+Aspiring software developer with a strong foundation in programming, problem-solving, and software design.
+Eager to contribute to a dynamic team where I can apply and enhance my technical skills in real-world
+projects while continuing to learn and grow in the field of technology.
+
+% ================= EDUCATION =================
+\section*{Education}
+\sectionrule
+
+\begin{tabularx}{\linewidth}{X r}
+\textbf{B.Tech in Computer Science and Engineering (Internet of Things)} & \textbf{2022 -- 2026} \\
+Pranveer Singh Institute of Technology, Kanpur & Percentage: 65\% \\
+\end{tabularx}
+
+\vspace{4pt}
+\begin{tabularx}{\linewidth}{X r}
+\textbf{Intermediate} & \textbf{2019 -- 2021} \\
+Dr. B.R. Ambedkar I.C., Bhim Nagar, Jalaun & Percentage: 77\% \\
+\end{tabularx}
+
+\vspace{4pt}
+\begin{tabularx}{\linewidth}{X r}
+\textbf{High School} & \textbf{2017 -- 2019} \\
+Parashuram I.C., Ganesh Nagar, Jalaun & Percentage: 80\% \\
+\end{tabularx}
+
+% ================= COURSEWORK =================
+\section*{Coursework / Skills}
+\sectionrule
+\textbf Data Structures \& Algorithms, OOP Concepts, DBMS, Machine Learning,
+Operating Systems, Web Development
+
+% ================= TECHNICAL SKILLS =================
+\section*{Technical Skills}
+\sectionrule
+\textbf{Programming Languages: }    C++ , JavaScript, C \\
+\textbf{Frontend Development: } HTML, CSS, Bootstrap, React.js, Angular\\
+\textbf{Backend Development: } Node.js, Express.js,
+FastAPI\\
+\textbf{Databases:} MySQL, MongoDB\\
+\textbf{Tools:} Git, GitHub, MS Office, Excel\\
+\textbf{Soft Skills:}  Team Collaboration, Time Management, Critical Thinking
+
+% ================= PROJECTS =================
+\section*{Projects}
+\sectionrule
+
+\textbf{Lung Cancer Detection} \hfill March 2025 -- Present\\
+ML-powered early detection using genetic algorithm and ML libraries
+\begin{itemize}
+  \item Implemented genetic algorithm and classifiers such as Random Forest, SVM, Naive Bayes
+\end{itemize}
+
+\textbf{Mountain Climber Health and GPS Tracker} \hfill Feb 2025 -- May 2025\\
+Real-time health and location tracking system
+\begin{itemize}
+  \item Used Arduino Nano, GSM Module, ESP8266, Atmega Controller
+  \item Integrated Heartbeat Sensor and Temperature Sensor
+\end{itemize}
+
+
+
+
+% ================= CERTIFICATIONS =================
+\section*{Certifications}
+\sectionrule
+\begin{itemize}
+  \item Basics in C++ and Foundational Skills in Data Science and ML — Coding Ninjas
+  \item HTML5, CSS, JavaScript, Node.js, MongoDB, DBMS Part 1–2, OOP with Python — Infosys Springboard
+\end{itemize}
+
+\end{document}
